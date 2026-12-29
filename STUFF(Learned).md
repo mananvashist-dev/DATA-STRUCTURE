@@ -20,7 +20,7 @@ Node* temp=new node();
 //so vbascially we have to connect the last node tail to the new node head
 //for that we will do travrsing
 Node* temp1=head;
-while(*temp1.next1=NULL){
+while(*temp1.next1!=NULL){
 temp1=*temp1.next;
 }
 //now *temp1.next has the last node tail
